@@ -1,0 +1,35 @@
+{
+  "name": "cv-historia-ajuste",
+  "version": "1.0.0",
+  "description": "Skill para reestruturar bullets de currículo em 3 categorias narrativas: responsabilidades, ferramentas/métodos e resultados",
+  "main": "skills/cv_historia_ajuste/SKILL.md",
+  "keywords": [
+    "cv",
+    "currículo",
+    "skill",
+    "reestruturação",
+    "narração",
+    "experiências profissionais"
+  ],
+  "author": {
+    "name": "armel-felipe"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/armel-felipe/cv-historia-ajuste.git"
+  },
+  "bin": {
+    "cv-historia-ajuste": "./scripts/install.sh"
+  },
+  "scripts": {
+    "install": "./scripts/install.sh",
+    "uninstall": "./scripts/uninstall.sh"
+  },
+  "files": [
+    "skills/",
+    "scripts/",
+    "README.md",
+    "LICENSE"
+  ]
+}
